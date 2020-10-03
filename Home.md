@@ -9,7 +9,7 @@
 * Brian Rogador - brian-jos
 * Levi Shavers - lshavers
 
-## Part 1:
+## Project Part 2 -- Preparation:
 * [Product Backlog](https://docs.google.com/spreadsheets/d/17Fe8ZkerGltAGJfUnAHpLno74F8igIEUr2IDcbr1omc/edit#gid=0)
 * User Interface Mockups and Storyboard Sequences
 * Object-Oriented Analysis
