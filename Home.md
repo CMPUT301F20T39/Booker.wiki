@@ -13,4 +13,3 @@
 * [Product Backlog](https://docs.google.com/spreadsheets/d/17Fe8ZkerGltAGJfUnAHpLno74F8igIEUr2IDcbr1omc/edit#gid=0)
 * [User Interface Mockups and Storyboard Sequences](https://www.figma.com/files/project/16272694/Storyboarding)
 * [Object-Oriented Analysis](https://github.com/CMPUT301F20T39/Booker/wiki/Object-Oriented-Analysis)
-* **NOTE: hyperlink each deliverable and remove this note when finished**
